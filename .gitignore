@@ -1,0 +1,9 @@
+# Secrets — never commit
+.env
+
+# Go build output
+/cineverse-backend
+*.exe
+
+# OS junk
+.DS_Store
